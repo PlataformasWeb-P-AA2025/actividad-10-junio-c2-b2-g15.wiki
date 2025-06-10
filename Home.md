@@ -5,3 +5,7 @@
 Es la salida de un script CGI (Common Gateway Interface)
 La funcion de esta pagina es la de mostrar un saludo o mensaje personalizado a un usuario.
 
+-------------------------------------------------
+
+Esto funciona debido a 
+
